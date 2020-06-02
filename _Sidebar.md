@@ -1,1 +1,1 @@
-* [Introduction](https://github.com/Alex-D-Green/DDictionary/wiki/Introduction)
+* [Home](https://github.com/Alex-D-Green/DDictionary/wiki/Home)
