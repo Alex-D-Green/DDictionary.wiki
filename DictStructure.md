@@ -8,23 +8,23 @@ The dictionary consists of clauses, translations and relations.
 Clause it's a word definition. 
 
 Each clause contains (bold for mandatory properties):
-    * **The word itself (each word should be unique throughout the dictionary)**;
-    * **Group of the word** - how well user know this word;
-    * Transcription;
-    * Link to the sound file;
-    * Context/example/notes - an arbitrary piece of information related to the word;
-    * Translations;
-    * Relations.
+* **The word itself (each word should be unique throughout the dictionary)**;
+* **Group of the word** - how well user know this word;
+* Transcription;
+* Link to the sound file;
+* Context/example/notes - an arbitrary piece of information related to the word;
+* Translations;
+* Relations.
 
 
 ## Word groups
 
 Each word belongs to one of five groups depending on how well it's known by user:
-    * A group - for definitely known words;
-    * B group - for well known words;
-    * C group - for relatively known words;
-    * D group - for unknown words that needed to be memorized;
-    * E group - for totally unknown words.
+* A group - for definitely known words;
+* B group - for well known words;
+* C group - for relatively known words;
+* D group - for unknown words that needed to be memorized;
+* E group - for totally unknown words.
 
 User assign a group to the word by itself and reassign it with the time depending on his/her progress.
 
