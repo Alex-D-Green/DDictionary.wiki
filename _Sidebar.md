@@ -1,1 +1,1 @@
-Introduction
+* [Introduction](https://github.com/Alex-D-Green/DDictionary/wiki/Introduction)
