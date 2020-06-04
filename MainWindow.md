@@ -11,7 +11,7 @@ Less straightforward columns are:
 * Play - button to play clause's sound (if link was set);
 * Relations - words those have relations with this one, user can edit relations by clicking link in this column;
 * Show relations - button to set up filter that shows only this word and all related words;
-* Watched count - the count the word was watched ([see watch counter below](MainWindow.md#watch-counter));
+* Watched count - the count the word was watched ([see watch counter below](MainWindow#watch-counter));
 * Meaning score - percent of success in trainings those check knowledge of meaning of this word;
 * Spelling score - percent of success in trainings those check knowledge of spelling of this word;
 * Listening score - percent of success in trainings those check audio recognition of this word.
@@ -23,7 +23,7 @@ For all score columns the higher percent means the better result.
 
 ## Watch counter
 
-Each time the user opens clause's edit window or [info window](MainWindow.md#info-popup) 
+Each time the user opens clause's edit window or [info window](MainWindow#info-popup) 
 the clause's watch count is incremented (but only once per day). So that, the frequently user watch information 
 about a word the more its watching count will be.
 
