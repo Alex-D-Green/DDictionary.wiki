@@ -23,27 +23,30 @@ For all score columns the higher percent means the better result.
 
 ## Watch counter
 
-Each time the user opens clause's edit window or [info window](MainWindow#info-popup) 
-the clause's watch count is incremented (but only once per day). So that, the frequently user watch information 
-about a word the more its watching count will be.
+Each time the user opens [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) or 
+[info window](MainWindow#info-popup) the clause's watch count is incremented (but only once per day). 
+So that, the frequently user watch information about a word the more its watching count will be.
 
 
 ## Filtration of the words
 
-In the top left corner of the main window are placed controls of filtration.
+In the top left corner of the main window controls of filtration are placed.
 
-Left most button allows select all clauses in the window or clear selection (by second click).
+Left most button allows to select all clauses in the window or clear selection (by second click).
 
 Then goes filtration field. User can write a text in it and the program remains only clauses which properties
-contain this text, and cells with the text become highlighted. For example in the image below the user entered "ab" 
-text, this text presents in "**ab**rigo" and "pal**ab**ra" words themselves. Clause "refugio" remained because it contains 
-relation "**ab**rigo", and "volar" clause remained because it contains context "vol**ab**an piedras". Note that clauses
-those match by word itself (like "abrigo" and "palabra") always will be in the top rows.
+contain this text, and cells with that text become highlighted. For example in the image below the user entered "ab" 
+text, this text is present in "**ab**rigo" and "pal**ab**ra" words themselves. Clause "refugio" is remained because it 
+contains relation "**ab**rigo", and "volar" clause is remained because it contains context "vol**ab**an piedras". 
+Note that clauses those match by word itself (like "abrigo" and "palabra") always will be in the top rows.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/MainWindowFiltration.png|alt=main_window_filtration]]
 
 One can use underscore wildcard symbol to describe any later e.g. "a_r" will match with words "**abr**igo", "c**aer**", 
 "pal**abr**a", etc.
+
+It's not necessary to set focus on the filed by clicking it, one can just start typing and the text will be entered in 
+the field automatically.
 
 Next to the text filtration field goes groups filtration list. It allows to set clauses of what group[s] should be 
 shown in the table.
@@ -53,7 +56,7 @@ shown in the table.
 These conditions are combined if they were set together, whereas "Show relations" button replace any other filtration 
 criteria.
 
-Then goes clear filter button that removes filtration criteria and all words will be shown after that. If this button is 
+Then goes clear filter button that removes filtration criteria (all words will be shown after that). If this button is 
 pressed with Alt key then it clears sorting order instead.
 
 At the bottom on the window there is a status bar that contains "Total words", "Shown words" (the other words are hidden 
@@ -62,4 +65,44 @@ by filter) and "Selected words" counters.
 
 ## Info popup
 
+When one puts mouse cursor over a row the info popup appears (if it's not switched off in the settings).
+
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/MainWindowInfoPopup.png|alt=main_window_info_popup]]
+
+This window contains major clause's information: word, translations, transcription, group of the word, date of the
+last view, [watch counter](MainWindow#watch-counter) and word's relations.
+
+If one puts cursor over a relation string its translations will be shown.
+
+When the window appears it plays clause's sound (if link was set and if this option isn't switched off in the settings).
+
+Window will not appears over columns with buttons or hyper-links, or when filtration field has focus.
+
+To prevent showing of this window one can hold Shift key while move mouse cursor. If window is appeared already, Escape key
+allows to hide it.
+
+Info popup allows to view words' data quickly, the other way of viewing words' data is 
+[clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) 
+(mouse double click on a row or Space key after a row selection).
+
+
 ## Main commands
+
+Most of the commands can be found in the Actions menu or context menu.
+
+| Command | Hot key | Description |
+|---------|---------|-------------|
+| Copy | Ctrl+C | Copy selected row in the clipboard. |
+| Select All/Clear selection | Ctrl+A | Select all clauses in the window or clear selection (by second click). |
+| Clear filter | Ctrl+F | Clear current filter. |
+| Clear sorting | Ctrl+Alt+F | Clear current sorting. |
+| Add word | Ctrl+W | Show empty [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) to add a new clause in the dictionary. |
+| Edit word relations | Ctrl+R | Show words [relations edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for selected word. Same as click on the hyper-link. |
+| Create multirelation | Ctrl+M | Show [multirelation creating window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for several selected words. |
+| Delete selected words | Delete | Remove selected words from the dictionary. |
+| Move selected words to | | Move selected words in a certain words group (A, B, C, etc). |
+
+Mouse double click on a row or Space key after a row selection opens 
+[clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) for selected word.
+
+Some of the commands are duplicated by controls in the top of the window.
