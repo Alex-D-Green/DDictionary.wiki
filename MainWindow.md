@@ -100,7 +100,7 @@ Most of the commands can be found in the Actions menu or context menu.
 | Edit word relations | Ctrl+R | Show words [relations edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for selected word. Same as click on the hyper-link. |
 | Create multirelation | Ctrl+M | Show [multirelation creating window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for several selected words. |
 | Delete selected words | Delete | Remove selected words from the dictionary. |
-| Move selected words to | | Move selected words in a certain words group (A, B, C, etc). |
+| Move selected words to | | Move selected words in a certain [words group (A, B, C, etc)](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups). |
 
 Mouse double click on a row or Space key after a row selection opens 
 [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) for selected word.
