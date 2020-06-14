@@ -2,7 +2,7 @@
 * [Dictionary structure](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure)
 * [Main window](https://github.com/Alex-D-Green/DDictionary/wiki/MainWindow)
 * [Adding new words](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords)
-* Adding relations
+* [Adding relations](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations)
 * Import/Export
 * Trainings
     * Word - translation

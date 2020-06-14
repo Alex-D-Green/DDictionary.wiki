@@ -33,16 +33,18 @@ User assign a group to the word by itself and reassign it with the time dependin
 
 Each word could contain zero or more translations.
 
-Each translation includes the translation itself and optionally name of the part of the speech (e.g. "bark" noun, "to bark" verb).
+Each translation includes the translation itself and optionally name of the part of the speech (e.g. "bark" noun, "to bark" 
+verb).
 
 
 ## Relations
 
-Each word could contain zero or more relations. Relation it's a link between two words, with description.
-For instance Spanish words "abrigo" and "refugio" could have a relation "synonym" because they have quite similar meaning "shelter".
+Each word could contain zero or more relations. Relation it's a link between two words, with description that allows user 
+to memorize these words better. For instance Spanish words "abrigo" and "refugio" could have a relation "synonym" 
+because they have quite similar meaning "shelter".
 
-Which words should be linked by means of relations and what description should be, depends on user, it's not about certain rules.
-For example a user can link confusing personally for him/her words, or homophones, or whatever relation is needed 
+Which words should be linked by means of relations and what description should be, depends on user, it's not about certain
+rules. For example a user can link confusing personally for him/her words, or homophones, or whatever relation is needed 
 (maybe it's words those were taken by user from a certain book).
 
 Program will show word's relations in many places thus help user to better memorize words by means of building 

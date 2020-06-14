@@ -3,16 +3,17 @@
 To add a new clause into the dictionary one can use a button in the top left corner of the main window, menu command 
 or just press Ctrl+W.
 
-Window (with some data) for adding/editing clauses is shown below.
+Window (with some data) for adding/editing [clauses](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure) 
+is shown below.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingNewWords.png|alt=clause_editing_dialog]]
 
 In this example from top to bottom are shown:
-* Word's group selector ([see word groups](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups)) - **D**;
-* Word itself - **hierro**;
-* Below it buttons [to set up sound link](AddingNewWords#sound-link), play the sound and a field for transcription - **empty in this example**;
-* Next rows with [translations](AddingNewWords#translations) - **iron (n)** and **iron (v)** and button to add new ones;
-* Next context filed - **also - de fierro**;
+* Word's group selector ([see word groups](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups)) - **"D"**;
+* Word itself - **"hierro"**;
+* Below it buttons [to set up sound link](AddingNewWords#sound-link), play the sound and a field for transcription - **"empty in this example"**;
+* Next rows with [translations](AddingNewWords#translations) - **"iron (n)"** and **"iron (v)"** and button to add new ones;
+* Next context filed - **"also - de fierro"**;
 * And finally "Delete", "Add new" and ["Save"](AddingNewWords#saving-data) buttons in the bottom of the window.
 
 In the right side of the window relations are resided. One add/remove/change them by clicking on "[Add/Edit]" link or
