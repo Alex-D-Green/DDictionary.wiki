@@ -7,7 +7,7 @@ There are several ways to create relations:
 * By clicking a link in the "Relations" column of the main window;
 * By clicking a link in the "Relations" area of the 
 [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords);
-* By means of ["Create multirelation" window](AddingRelations#CreatingMultirelation).
+* By means of ["Create multirelation" window](AddingRelations#creating-multirelation).
 
 The first two ways lead to the "Relation" window:
 
@@ -42,6 +42,6 @@ related words and press Ctrl+M (or use menu command). After that set a descripti
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingRelationsMulti.png|alt=multirelations_window]]
 
-It's not recommended to select more than 3-4 words at the time, because it leads to creation a big amount of relations.
-Relations are needed to help memorize the words, so it's recommended to create them when it really helps to memorize words, 
-and not for words classification or something like that.
+Under the hood it's just a bunch of relations between all possible word pairs. So, it's not recommended to select more than 3-4 
+words at the time, because it leads to creation a big amount of relations. Relations are needed to help memorize the words, so 
+it's recommended to create them when it really helps to memorize words, and not for words classification or something like that.

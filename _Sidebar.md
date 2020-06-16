@@ -3,7 +3,7 @@
 * [Main window](https://github.com/Alex-D-Green/DDictionary/wiki/MainWindow)
 * [Adding new words](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords)
 * [Adding relations](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations)
-* Import/Export
+* [Import/Export](https://github.com/Alex-D-Green/DDictionary/wiki/ImportExport)
 * Trainings
     * Word - translation
     * Translation - word
