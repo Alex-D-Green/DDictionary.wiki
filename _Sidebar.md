@@ -4,7 +4,7 @@
 * [Adding new words](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords)
 * [Adding relations](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations)
 * [Import/Export](https://github.com/Alex-D-Green/DDictionary/wiki/ImportExport)
-* Trainings
+* [Trainings](https://github.com/Alex-D-Green/DDictionary/wiki/Trainings)
     * Word - translation
     * Translation - word
     * Words constructor
