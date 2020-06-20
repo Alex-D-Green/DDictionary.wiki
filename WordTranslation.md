@@ -27,7 +27,7 @@ After that program will show the correct answer by outlining the button with it 
 In this example user chose "mole" answer for the "café" word. Program shows that the correct answer is
 "coffee; cafe; coffee house" whereas "mole" is a wrong answer.
 
-Also program shown word's context in the left-down corner and all word's 
+Also program shows word's context in the left-down corner and all word's 
 [relations](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#relations), "leche" in the example 
 (user can see their translations in the tooltips).
 

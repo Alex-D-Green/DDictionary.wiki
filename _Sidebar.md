@@ -7,7 +7,7 @@
 * [Trainings](https://github.com/Alex-D-Green/DDictionary/wiki/Trainings)
     * [Translation - word](https://github.com/Alex-D-Green/DDictionary/wiki/TranslationWord)
     * [Word - translation](https://github.com/Alex-D-Green/DDictionary/wiki/WordTranslation)
-    * Words constructor
-    * Listening
+    * [Words constructor](https://github.com/Alex-D-Green/DDictionary/wiki/WordsConstructor)
+    * [Listening](https://github.com/Alex-D-Green/DDictionary/wiki/Listening)
     * Sprint
     * [Training result window](https://github.com/Alex-D-Green/DDictionary/wiki/TrainingResultWindow)
