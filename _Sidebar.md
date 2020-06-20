@@ -5,8 +5,9 @@
 * [Adding relations](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations)
 * [Import/Export](https://github.com/Alex-D-Green/DDictionary/wiki/ImportExport)
 * [Trainings](https://github.com/Alex-D-Green/DDictionary/wiki/Trainings)
-    * Word - translation
-    * Translation - word
+    * [Translation - word](https://github.com/Alex-D-Green/DDictionary/wiki/TranslationWord)
+    * [Word - translation](https://github.com/Alex-D-Green/DDictionary/wiki/WordTranslation)
     * Words constructor
     * Listening
     * Sprint
+    * [Training result window](https://github.com/Alex-D-Green/DDictionary/wiki/TrainingResultWindow)

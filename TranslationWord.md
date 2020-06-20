@@ -1,0 +1,37 @@
+﻿# Translation-Word training
+
+The point of this training is: program shows to user translation of a foreign word and five possible 
+answers, and the user must choose the correct foreign word. That's one round, training consists 
+up to ten rounds (if there are enough words).
+
+This training is focused on the knowledge of the meaning of the words.
+
+Firstly answers are hidden to allow the user to remember the correct answer by himself/herself. 
+This behavior could be switched off by the option in the program settings.
+
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/TranslationWordHidden.png|alt=hidden_answers]]
+
+Then user must press "Show the options" button on press "Enter" key to see possible answers.
+
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/TranslationWordAnswers.png|alt=shown_answers]]
+
+Then user must choose one out of five possible answers and press related button or number key. 
+Or if user doesn't know the right answer he/she could press "I don't know" button.
+
+After that program will show the correct answer by outlining the button with it with the green color.
+
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/TranslationWordRoundResult.png|alt=round_result]]
+
+In this example user chose "vidrio" answer for the "coffee; cafe; coffee house" word. Program shows that 
+the correct answer is "café" whereas "vidrio" is a wrong answer.
+
+Also program shown word's context in the left-down corner and all word's 
+[relations](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#relations), "leche" in the example 
+(user can see their translations in the tooltips).
+
+When the correct answer is shown user can press any answer buttons to hear their sounds.
+
+To move to the next round user must press "Next question" button or "Enter" key.
+
+When all rounds of the training are finished user will see 
+[Training result window](https://github.com/Alex-D-Green/DDictionary/wiki/TrainingResultWindow).

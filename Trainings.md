@@ -10,8 +10,8 @@ The program allows to training first three components.
 
 | Training type      | Meaning | Spelling | Listening |
 |--------------------|---------|----------|-----------|
-| Word - translation | * |   |   |
 | Translation - word | * |   |   |
+| Word - translation | * |   |   |
 | Words constructor  | * | * |   |
 | Listening          |   | * | * |
 | Sprint             | * |   |   |
