@@ -9,5 +9,5 @@
     * [Word - translation](https://github.com/Alex-D-Green/DDictionary/wiki/WordTranslation)
     * [Words constructor](https://github.com/Alex-D-Green/DDictionary/wiki/WordsConstructor)
     * [Listening](https://github.com/Alex-D-Green/DDictionary/wiki/Listening)
-    * Sprint
+    * [Sprint](https://github.com/Alex-D-Green/DDictionary/wiki/Sprint)
     * [Training result window](https://github.com/Alex-D-Green/DDictionary/wiki/TrainingResultWindow)

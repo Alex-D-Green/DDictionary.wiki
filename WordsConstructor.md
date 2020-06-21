@@ -46,4 +46,4 @@ When the correct answer is shown user can press button with speaker or "Ctrl+Spa
 To move to the next round user must press "Next question" button or "Enter" key.
 
 When all rounds of the training are finished user will see 
-[Training result window](https://github.com/Alex-D-Green/DDictionary/wiki/TrainingResultWindow).
+[training result window](https://github.com/Alex-D-Green/DDictionary/wiki/TrainingResultWindow).
