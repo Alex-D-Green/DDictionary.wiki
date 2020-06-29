@@ -18,16 +18,16 @@ window or in the clause's edit window before command.
 
 Below relations rows are resided (only one in this example - "leche"). "X" button on the right allows to delete relation row.
 
-The last row is for creation new relations. One can select related word (it's better to just start typing because the list 
-tends to be really long), give a description for the relation (as "drinks" in the example with "leche"), 
-set or not backlink and add the new relation.
+The last row is for creation of new relations. One can select related word (it's better to just start typing because 
+the list tends to be really long), give a description for the relation (as "drinks" in the example with "leche"), 
+set if needed backlink and add the new relation.
 
-If backlink is set then will be created two relations: from this word to another and vice versa, both with the same
-description. Thus user can make unsymmetrical links by clearing this checkbox.
+If backlink is set then two relations will be created: from this word to another and vice versa, both with the same
+description. Thus user can make "unsymmetrical" links by clearing this checkbox.
 
-Only "Accept" button save the changes, otherwise all "added/deleted" relations remain untouched.
+Only "Accept" button saves the changes, otherwise all "added/deleted" relations remain untouched.
 
-Note, there is no way to delete backlink in this window, to do so one needs to open relation for the other word and
+Note, there is no way to delete backlink in this window, to do so one must open relations window for the other word and
 delete relation there by hand.
 
 To see translation of the related word ("leche" in this example) one can put mouse cursor over it, the translations will be
@@ -37,11 +37,12 @@ shown in the tooltip.
 ## Creating multirelation
 
 Sometime it's needed to create relations between more than two words. To do it in a simple way user can select all 
-related words and press Ctrl+M (or use menu command). After that set a description for relation and click 
+related words and press Ctrl+M (or use menu command). And after that set a description for the relation and click 
 "Create relations" button.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingRelationsMulti.png|alt=multirelations_window]]
 
-Under the hood it's just a bunch of relations between all possible word pairs. So, it's not recommended to select more than 3-4 
-words at the time, because it leads to creation a big amount of relations. Relations are needed to help memorize the words, so 
-it's recommended to create them when it really helps to memorize words, and not for words classification or something like that.
+Under the hood it's just a bunch of relations between all possible word pairs. So, it's not recommended to select more 
+than 3-4 words at the time, because it leads to creation a big amount of relations. Relations are needed to help memorize 
+the words, so it's recommended to create them when it really helps to memorize words, and not for words classification or 
+something like that.

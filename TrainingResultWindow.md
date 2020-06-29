@@ -6,17 +6,17 @@ This window appears after a training is finished.
 
 On the top of the window the amount of right answers is shown and percent of success for the training.
 
-Below there are two groups of words "Mistakes" and "Correct" those contain respective user answers.
+Below there are two groups of words "Mistakes" and "Correct" that contain respective user answers.
 
 The total amount of words in this window could exceed the count of rounds. That's because in some trainings 
-if user makes a mistake then both the word that was as the right answer, and the word that was wrongly chosen as
+if user makes a mistake then both the word that was the right answer, and the word that was wrongly chosen as
 the right answer are counted as mistakes.
 
 User can study training result, play words' sounds and even quickly open a word in the 
 [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) and change it 
 (e.g. change word group).
 
-Depending on the type of the training additionally could be shown the amount of tries and spent time for
+Depending on the type of the training additionally could be shown the amount of tries and elapsed time on
 each answer.
 
 Further user can close the window to quit the training or press "Run one more" button to start a new

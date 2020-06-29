@@ -4,9 +4,9 @@ The point of this training is: program shows to user translation of a foreign wo
 answers, and the user must choose the correct foreign word. That's one round, training consists 
 up to ten rounds (if there are enough words).
 
-This training is focused on the knowledge of the meaning of the words.
+This training is focused on words' meaning knowledge.
 
-Firstly answers are hidden to allow the user to remember the correct answer by himself/herself. 
+Firstly answers are hidden to allow user to remember the correct answer by himself/herself. 
 This behavior could be switched off by the option in the program settings.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/TranslationWordHidden.png|alt=hidden_answers]]
@@ -15,21 +15,21 @@ Then user must press "Show the options" button on press "Enter" key to see possi
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/TranslationWordAnswers.png|alt=shown_answers]]
 
-Then user must choose one out of five possible answers and press related button or number key. 
+Then user must choose one of five possible answers and press respective button or number key. 
 Or if user doesn't know the right answer he/she could press "I don't know" button.
 
 After that program will show the correct answer by outlining the button with it with the green color.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/TranslationWordRoundResult.png|alt=round_result]]
 
-In this example user chose "vidrio" answer for the "coffee; cafe; coffee house" word. Program shows that 
-the correct answer is "café" whereas "vidrio" is a wrong answer.
+In this example user chose "vidrio" answer for the "coffee; cafe; coffee house" translation. Program shows that 
+the correct answer is "café" whereas "vidrio" it's a wrong answer.
 
 Also program shows word's context in the left-down corner and all word's 
-[relations](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#relations), "leche" in the example 
-(user can see their translations in the tooltips).
+[relations](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#relations), "leche" in this example 
+(one can see translations of the relations in the tooltips).
 
-When the correct answer is shown user can press any answer buttons to hear their sounds.
+When the correct answer is shown user can press any answer buttons to listen to their sounds.
 
 To move to the next round user must press "Next question" button or "Enter" key.
 
