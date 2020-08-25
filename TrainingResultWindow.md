@@ -19,8 +19,9 @@ User can study training result, play words' sounds and even quickly open a word 
 Depending on the type of the training additionally could be shown the amount of tries and elapsed time on
 each answer.
 
-Further user can close the window to quit the training or press "Run one more" button to start a new
-training of the same type.
+Further user can close the window to quit the training, press "Go to statistic" button to close all windows 
+and go to the [statistic window](https://github.com/Alex-D-Green/DDictionary/wiki/Trainings#trainings-statistic) 
+or press "Run one more" button to start a new training of the same type.
 
 For the new training will be chosen a new set of words from the initial words list plus all words from the
 wrong answers.
