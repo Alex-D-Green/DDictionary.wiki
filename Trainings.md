@@ -47,5 +47,5 @@ of the main window (Meaning/Spelling/Listening score) or more detailed in the st
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/Trainings.png|alt=statistic_window]]
 
-This window contains all statistic by all types of trainings and shows the same statistic for the last month
-separately, to allow user to track the changes.
+This window contains all statistic by all types of trainings and shows some statistic for the last month
+separately.
