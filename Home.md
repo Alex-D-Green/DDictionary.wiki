@@ -14,7 +14,7 @@ The other features of the program are:
  * Ranging words [by groups](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups) depending on how well they are known;
  * [Import/Export through the CSV format](https://github.com/Alex-D-Green/DDictionary/wiki/ImportExport);
  * [Trainings](https://github.com/Alex-D-Green/DDictionary/wiki/Trainings) to memorize the words;
- * Custom UI scaling.
+ * [Custom UI scaling](https://github.com/Alex-D-Green/DDictionary/wiki/MainWindow#ui-scaling).
 
 
 ## License
