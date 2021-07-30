@@ -57,7 +57,8 @@ These conditions are combined if they were set together, whereas "Show relations
 criteria.
 
 Next to the filtration groups list go word's adding date pickers. They allow to specify since when a word must be added 
-and/or till when, to pass filtration (pickers can be used separately).
+and/or till when, to pass filtration (pickers can be used separately). E.g. one can show words those were added after
+January first 2020 and before January first 2021 (words which were added in the dictionary during 2020).
 
 Then goes clear filter button that removes filtration criteria (all words will be shown after that). If this button is 
 pressed with "Alt" key then it resets sorting order instead.
