@@ -56,6 +56,9 @@ shown in the table.
 These conditions are combined if they were set together, whereas "Show relations" button replaces any other filtration 
 criteria.
 
+Next to the filtration groups list go word's adding date pickers. They allow to specify since when a word must be added 
+and/or till when, to pass filtration (pickers can be used separately).
+
 Then goes clear filter button that removes filtration criteria (all words will be shown after that). If this button is 
 pressed with "Alt" key then it resets sorting order instead.
 
@@ -106,3 +109,11 @@ Mouse double click on a row or "Space" key after a row selection open
 [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) for selected word.
 
 Some of the commands are duplicated by controls in the top of the window.
+
+
+## UI scaling
+
+Scaling of the main window, all popup windows (including trainings) and [info window](MainWindow#info-popup) 
+could be set separately.
+
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/ScaleSettings.png|alt=scale_settings]]
