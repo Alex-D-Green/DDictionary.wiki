@@ -114,6 +114,6 @@ Some of the commands are duplicated by controls in the top of the window.
 ## UI scaling
 
 Scaling of the main window, all popup windows (including trainings) and [info window](MainWindow#info-popup) 
-could be set separately.
+could be set separately in the settings.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/ScaleSettings.png|alt=scale_settings]]
