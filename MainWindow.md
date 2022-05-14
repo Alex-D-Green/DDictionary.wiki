@@ -101,7 +101,7 @@ Most of the commands can be found in the "Actions" menu or in the context menu.
 | Select All/Clear selection | Ctrl+A | Select all rows in the window or clear selection (by another click). |
 | Clear filter | Ctrl+F | Clear current filter (show all words). |
 | Clear sorting | Ctrl+Alt+F | Reset current sorting. |
-| Remove asterisk | | Remove asterisk for selected words. |
+| Remove asterisk | Ctrl+Shift+Z | Remove asterisk for selected words. |
 | Set asterisk | | Set certain [kind of asterisk](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks) for selected words. |
 | Add word | Ctrl+W | Show empty [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) to add a new clause in the dictionary. |
 | Edit word relations | Ctrl+R | Show [words relations edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for selected word. Same as click on the hyper-link. |
