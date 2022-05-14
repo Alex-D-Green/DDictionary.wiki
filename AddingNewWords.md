@@ -11,7 +11,8 @@ is shown below.
 In this example from top to bottom are shown:
 * Word's group selector ([see word groups](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups)) - **"D"**;
 * The word itself - **"hierro"**;
-* Below it buttons [to set up sound link](AddingNewWords#sound-link), play the sound and a field for transcription - **"empty in this example"**;
+* Below it buttons [to set up sound link](AddingNewWords#sound-link), play the sound, field for transcription - **"empty in this example"** 
+and [asterisk type](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks) selector;
 * Next rows with [translations](AddingNewWords#translations) - **"iron (n)"** and **"iron (v)"** and button to add new ones;
 * Next context filed - **"also - de fierro"**;
 * And finally "Delete", "Add new" and ["Save"](AddingNewWords#saving-data) buttons in the bottom of the window.

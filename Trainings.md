@@ -35,9 +35,10 @@ given type of training.
 Words for a training are picked up from ones that currently shown in the main window. Thus user can determine
 a set of word by filtration (e.g. user can set certain word groups).
 
-Then program picks up needed amount of the more appropriate words from the shown ones (considering word's training 
-statistic, date of the last training, etc.). Some words will be chosen randomly. The program goes through all
-words with an accent on hard ones for user.
+Then program picks up needed amount of the more appropriate words from the shown ones (considering word's 
+[asterisk type](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks), training statistic, 
+date of the last training, etc.). Some words will be chosen randomly. The program goes through all words with 
+an accent on hard ones for user.
 
 
 ## Trainings statistic

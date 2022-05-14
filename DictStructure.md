@@ -29,6 +29,25 @@ Each word belongs to one of five groups depending on how well it's known by user
 User assign a group to the word by itself and reassign it with the time, depending on his/her progress.
 
 
+## Word asterisks
+
+Asterisk is a mark that allows user to specify words which user wants to focus on. These words will be selected 
+for training at least once a day (if user go through enough amount of trainings that day). But only words
+within active filter could be selected, that is if a word is not shown on the main window it cannot be selected
+for training regardless of its asterisk type.
+
+There are several types of asterisk:
+* A - word should be trained in all kinds of training;
+* M - word should be trained in any kind of meaning training;
+* S - word should be trained in any kind of spelling training;
+* L - word should be trained in the listening training.
+
+[Information about types of trainings](https://github.com/Alex-D-Green/DDictionary/wiki/Trainings#trainings)
+
+Once a word with asterisk passed through the related training it still could be selected again in the same day 
+but not due to its asterisk.
+
+
 ## Translations
 
 Each word could contain zero or more translations.

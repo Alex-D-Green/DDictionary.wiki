@@ -14,7 +14,8 @@ Less straightforward columns are:
 * Watched count - the amount of times the word was viewed ([see watch counter below](MainWindow#watch-counter));
 * Meaning score - percent of success in trainings that check knowledge of the meaning of words;
 * Spelling score - percent of success in trainings that check knowledge of the spelling of words;
-* Listening score - percent of success in trainings that check audio recognition of the words.
+* Listening score - percent of success in trainings that check audio recognition of the words;
+* Asterisk - [type of asterisk for the word](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks);
 
 For all score columns the higher percent means the better result.
 
@@ -100,6 +101,8 @@ Most of the commands can be found in the "Actions" menu or in the context menu.
 | Select All/Clear selection | Ctrl+A | Select all rows in the window or clear selection (by another click). |
 | Clear filter | Ctrl+F | Clear current filter (show all words). |
 | Clear sorting | Ctrl+Alt+F | Reset current sorting. |
+| Remove asterisk | | Remove asterisk for selected words. |
+| Set asterisk | | Set certain [kind of asterisk](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks) for selected words. |
 | Add word | Ctrl+W | Show empty [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) to add a new clause in the dictionary. |
 | Edit word relations | Ctrl+R | Show [words relations edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for selected word. Same as click on the hyper-link. |
 | Create multirelation | Ctrl+M | Show [multirelation creating window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for several selected words. |

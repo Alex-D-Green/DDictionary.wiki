@@ -14,7 +14,8 @@ the right answer are counted as mistakes.
 
 User can study training result, play words' sounds and even quickly open a word in the 
 [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) and change it 
-(e.g. change word group).
+(e.g. change word group). Alternatively user can quickly change word group and word asterisk type right 
+in this window by mouse wheel, when the mouse cursor is hovering over respective label.
 
 Depending on the type of the training additionally could be shown the amount of tries and elapsed time on
 each answer.
