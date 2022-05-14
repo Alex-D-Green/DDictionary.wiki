@@ -14,7 +14,8 @@ Each clause contains (bold for mandatory properties):
 * Link to the sound file (pronunciation of the word);
 * Context/example/notes - an arbitrary piece of information related to the word;
 * Translations;
-* Relations.
+* Relations;
+* Asterisk type.
 
 
 ## Word groups
