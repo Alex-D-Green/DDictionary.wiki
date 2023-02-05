@@ -7,7 +7,7 @@ whether the translation is right or wrong. That's one round, training consists u
 
 This training is focused on words' meaning knowledge.
 
-The time given for each answer could be 2, 3 or 4 seconds, depending on the program settings.
+The time given for each answer is several seconds depending on program settings.
 
 [[https://github.com/Alex-D-Green/DDictionary/wiki/images/SprintGetReady.png|alt=get_ready]]
 
