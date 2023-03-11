@@ -9,16 +9,16 @@ This training is focused on words' meaning knowledge and their spelling.
 Firstly letters are hidden to allow user to write the correct answer by himself/herself. 
 This behavior could be switched off by the option in the program settings.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordsConstructorHidden.png|alt=hidden_letter]]
+[[images/WordsConstructorHidden.png|alt=hidden_letter]]
 
 At any point of the round user can reveal letters by pressing "Backspace" or button with the eye icon.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordsConstructorShown.png|alt=shown_letters]]
+[[images/WordsConstructorShown.png|alt=shown_letters]]
 
 After that user can see all needed letters in alphabetical order which makes quiz a bit easier. To type 
 next letter user can press respective key on the keyboard or click the right letter by the mouse.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordsConstructor.png|alt=partly_written_word]]
+[[images/WordsConstructor.png|alt=partly_written_word]]
 
 Correct letters will fill out their places, and errors will increase errors counter in the top-right corner.
 The longer word, the more errors are allowed. If counter becomes less than zero, the whole answer will be 
@@ -32,7 +32,7 @@ value of the errors counter user can keep on trying to write the word till the e
 
 After user finished the word or pressed "I don't know" button program would show the right answer.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordsConstructorRoundResult.png|alt=round_result]]
+[[images/WordsConstructorRoundResult.png|alt=round_result]]
 
 If the errors counter is greater or equal than zero and user didn't press "I don't know" button the answer 
 will be counted as correct.

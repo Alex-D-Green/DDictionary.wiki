@@ -46,7 +46,7 @@ an accent on hard ones for user.
 Program saves all user trainings statistic for a dictionary. This statistic could be seen in the related columns
 of the main window (Meaning/Spelling/Listening score) or more detailed in the statistic window (Ctrl+F12).
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/Trainings.png|alt=statistic_window]]
+[[images/Trainings.png|alt=statistic_window]]
 
 This window contains all statistic by all types of trainings and shows some statistic for the last month
 separately.
@@ -57,7 +57,7 @@ separately.
 User could see their last 150 trained words in the history window. It could be opened from Trainings menu (Ctrl+F11) 
 or from Trainings statistic window (see above).
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/History.png|alt=history_window]]
+[[images/History.png|alt=history_window]]
 
 This window contains list of trained word sorted by training date. Each line represents training attempt. 
 It contains: date of training, word, word group, asterisk of the word, a mark whether the answer was correct or not 

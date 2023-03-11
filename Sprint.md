@@ -9,12 +9,12 @@ This training is focused on words' meaning knowledge.
 
 The time given for each answer is several seconds depending on program settings.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/SprintGetReady.png|alt=get_ready]]
+[[images/SprintGetReady.png|alt=get_ready]]
 
 After user pressed "Start" button or "Enter" key. Program starts to show questions one by one.
 In the bottom of the window there is a progress bar that shows remaining time to give an answer.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/SprintQuestion.png|alt=shown_question]]
+[[images/SprintQuestion.png|alt=shown_question]]
 
 User must choose whether the shown translation is correct for the given foreign word or not and 
 press respective button ("Yes" or "No"), or use arrows keys on keyboard.
@@ -24,7 +24,7 @@ question.
 
 For a short period of time after answering user is able to see whether the given answer is correct.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/SprintAnswer.png|alt=shown_answer]]
+[[images/SprintAnswer.png|alt=shown_answer]]
 
 It's a training on speed so user can't pause or slow down it and must give answers quickly till 
 the very end of the training.

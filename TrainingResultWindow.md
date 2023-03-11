@@ -2,7 +2,7 @@
 
 This window appears after a training is finished.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/TrainingResultWindow.png|alt=training_result_window]]
+[[images/TrainingResultWindow.png|alt=training_result_window]]
 
 On the top of the window the amount of right answers is shown and percent of success for the training.
 

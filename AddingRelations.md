@@ -11,7 +11,7 @@ There are several ways to create relations:
 
 The first two ways lead to the "Relation" window:
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingRelations.png|alt=relations_window]]
+[[images/AddingRelations.png|alt=relations_window]]
 
 In the top of the window "parent" word is shown ("cafe" in this example). It's a word that was selected in the main
 window or in the clause's edit window before command.
@@ -40,7 +40,7 @@ Sometime it's needed to create relations between more than two words. To do it i
 related words and press Ctrl+M (or use menu command). And after that set a description for the relation and click 
 "Create relations" button.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingRelationsMulti.png|alt=multirelations_window]]
+[[images/AddingRelationsMulti.png|alt=multirelations_window]]
 
 Under the hood it's just a bunch of relations between all possible word pairs. So, it's not recommended to select more 
 than 3-4 words at the time, because it leads to creation a big amount of relations. Relations are needed to help memorize 

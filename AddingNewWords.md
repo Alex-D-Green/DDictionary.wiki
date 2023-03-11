@@ -6,7 +6,7 @@ or just press Ctrl+W.
 Window (with some data) for adding/editing [clauses](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure) 
 is shown below.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingNewWords.png|alt=clause_editing_dialog]]
+[[images/AddingNewWords.png|alt=clause_editing_dialog]]
 
 In this example from top to bottom are shown:
 * Word's group selector ([see word groups](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups)) - **"D"**;
@@ -36,7 +36,7 @@ Remote files are cached locally once the sound was played.
 To set or change link user must press the left most button in the row of controls below the word field, and after that
 to enter data into the link window.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingNewWordsSound.png|alt=sound_link_dialog]]
+[[images/AddingNewWordsSound.png|alt=sound_link_dialog]]
 
 In the middle of the window field for the link is placed. To choose local file one can use "Browse local" button.
 Refresh button allows to update file in the cache (for remote files).
@@ -52,7 +52,7 @@ More used ones are supposed to be higher in the list.
 
 Click on the translation link opens translation edit window.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/AddingNewWordsTranslations.png|alt=translation_editing_dialog]]
+[[images/AddingNewWordsTranslations.png|alt=translation_editing_dialog]]
 
 Besides the translation itself one can set the part of the word (noun, adjective, etc) for the translation. Parts of the word
 are shown (in a short form) in many places.

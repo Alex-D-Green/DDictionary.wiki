@@ -36,7 +36,7 @@ form (e.g. to save data on the phone).
 
 An example of Html file:
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/ImportExport.png|alt=html_file_example]]
+[[images/ImportExport.png|alt=html_file_example]]
 
 
 ## Import data
