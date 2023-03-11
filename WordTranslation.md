@@ -11,7 +11,7 @@ This behavior could be switched off by the option in the program settings.
 
 Also user can use button with the speaker to hear the sound (if any) again, or press "Ctrl+Space" keys.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordTranslationHidden.png|alt=hidden_answers]]
+<img src="images/WordTranslationHidden.png" alt="hidden_answers" width="250"/>
 
 Then user must press "Show the options" button on press "Enter" key to see possible answers.
 
