@@ -9,20 +9,20 @@ This training is focused on words' meaning knowledge.
 Firstly answers are hidden to allow the user to remember the correct answer by himself/herself. 
 This behavior could be switched off by the option in the program settings.
 
-Also user can use button with the speaker to hear the sound (if any) again, or press "Ctrl+Space" keys.
+[[images/WordTranslationHidden.png|alt=hidden_answers]]
 
-<img src="images/WordTranslationHidden.png" alt="hidden_answers" />
+User must press "Show the options" button or press "Enter" key to see possible answers.
 
-Then user must press "Show the options" button on press "Enter" key to see possible answers.
+[[images/WordTranslationAnswers.png|alt=shown_answers]]
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordTranslationAnswers.png|alt=shown_answers]]
+After this user can use button with the speaker to listen to the sound (if any).
 
 Then user must choose one out of five possible answers and press respective button or number key. 
-Or if user doesn't know the right answer he/she could press "I don't know" button.
+Or if user doesn't know the right answer they could press "I don't know" button.
 
 After that program will show the correct answer by outlining the button with it with the green color.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordTranslationRoundResult.png|alt=round_result]]
+[[images/WordTranslationRoundResult.png|alt=round_result]]
 
 In this example user chose "mole" answer for the "café" word. Program shows that the correct answer is
 "coffee; cafe; coffee house" whereas "mole" it's a wrong answer.
