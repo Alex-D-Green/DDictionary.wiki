@@ -19,7 +19,7 @@ Less straightforward columns are:
 
 For all score columns the higher percent means the better result.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/MainWindow.png|alt=main_window]]
+<img src="images/MainWindow.png" alt="main_window" />
 
 
 ## Watch counter
@@ -41,7 +41,7 @@ text, this text is presented in "**ab**rigo" and "pal**ab**ra" words themselves.
 it contains relation "**ab**rigo", and "volar" clause is remained because it contains context "vol**ab**an piedras". 
 Note that clauses that match by the word itself (like "abrigo" and "palabra") always will be in the top rows.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/MainWindowFiltration.png|alt=main_window_filtration]]
+<img src="images/MainWindowFiltration.png" alt="main_window_filtration" />
 
 One can use underscore wildcard symbol to describe any letter, e.g. "a_r" will match with words "**abr**igo", "c**aer**", 
 "pal**abr**a", etc.
@@ -49,15 +49,19 @@ One can use underscore wildcard symbol to describe any letter, e.g. "a_r" will m
 It's not necessary to set focus on the field by clicking it, one can just start typing and text will be entered in 
 the field automatically.
 
-Next to the text filtration field goes filtration groups list. It allows to set clauses of what group[s] should be 
+Next to the text filtration field goes filtration groups list. It allows to set clauses of what group[s] must be 
 shown in the table.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/MainWindowFiltrationGroups.png|alt=main_window_filtration_groups]]
+<img src="images/MainWindowFiltrationGroups.png" alt="main_window_filtration_groups" />
 
 These conditions are combined if they were set together, whereas "Show relations" button replaces any other filtration 
 criteria.
 
-Next to the filtration groups list go word's adding date pickers. They allow to specify since when a word must be added 
+Next to the filtration group list goes parts of speech list which allows to filter out only certain parts of speech in the table. E.g. one can select "noun" then only words that can be translated as nouns will be shown. If these words can be translated as the other parts of speech only selected part of speech will be shown in the table. That is if user selected noun then in the table for word "madera" only "wood" (noun) translation will be shown but not "wooden" (adjective).
+
+<img src="images/MainWindowFiltrationWordParts.png" alt="main_window_filtration_wordparts" />
+
+Next to the part of speech list go word adding date pickers. They allow to specify since when a word must be added 
 and/or till when, to pass filtration (pickers can be used separately). E.g. one can show words those were added after
 January first 2020 and before January first 2021 (words which were added in the dictionary during 2020).
 
@@ -72,7 +76,7 @@ by filter) and "Selected words" counters.
 
 When user puts mouse cursor over a row the info popup appears (if it's not switched off in the settings).
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/MainWindowInfoPopup.png|alt=main_window_info_popup]]
+<img src="images/MainWindowInfoPopup.png" alt="main_window_info_popup" />
 
 This popup window contains major clause's information: word, translations, transcription, group of the word, 
 date of the last view, [watch counter](MainWindow#watch-counter) and word's relations.
@@ -102,12 +106,12 @@ Most of the commands can be found in the "Actions" menu or in the context menu.
 | Clear filter | Ctrl+F | Clear current filter (show all words). |
 | Clear sorting | Ctrl+Alt+F | Reset current sorting. |
 | Remove asterisk | Ctrl+Shift+Z | Remove asterisk for selected words. |
-| Set asterisk | | Set certain [kind of asterisk](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks) for selected words. |
+| Set asterisk | Ctrl+Shift+T/M/S/L | Set certain [kind of asterisk](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-asterisks) for selected words. |
 | Add word | Ctrl+W | Show empty [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) to add a new clause in the dictionary. |
 | Edit word relations | Ctrl+R | Show [words relations edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for selected word. Same as click on the hyper-link. |
 | Create multirelation | Ctrl+M | Show [multirelation creating window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingRelations) for several selected words. |
 | Delete selected words | Delete | Remove selected words from the dictionary. |
-| Move selected words to | | Move selected words in a certain [words group (A, B, C, etc)](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups). |
+| Move selected words to | Ctrl+Shift+A/B/C/D/E | Move selected words in a certain [words group (A, B, C, etc)](https://github.com/Alex-D-Green/DDictionary/wiki/DictStructure#word-groups). |
 
 Mouse double click on a row or "Space" key after a row selection open 
 [clause's edit window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords) for selected word.
@@ -120,4 +124,4 @@ Some of the commands are duplicated by controls in the top of the window.
 Scaling of the main window, all popup windows (including trainings) and [info window](MainWindow#info-popup) 
 could be set separately in the settings.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/ScaleSettings.png|alt=scale_settings]]
+<img src="images/ScaleSettings.png" alt="scale_settings" width="679" />

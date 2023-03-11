@@ -1,6 +1,6 @@
 # Welcome to the DDictionary Wiki
 
-DDictionary it's a program that was created to help people with the learning of a foreign language.
+DDictionary it's a program that was created to help people learn a foreign language.
 
 First and foremost it's a personal dictionary where one can collect all words that are needed to be remembered.
 But the program also contains several types of trainings to allow one better memorize (or recall) foreign words.

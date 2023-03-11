@@ -50,3 +50,22 @@ of the main window (Meaning/Spelling/Listening score) or more detailed in the st
 
 This window contains all statistic by all types of trainings and shows some statistic for the last month
 separately.
+
+
+## Trainings history
+
+User could see their last 150 trained words in the history window. It could be opened from Trainings menu (Ctrl+F11) 
+or from Trainings statistic window (see above).
+
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/History.png|alt=history_window]]
+
+This window contains list of trained word sorted by training date. Each line represents training attempt. 
+It contains: date of training, word, word group, asterisk of the word, a mark whether the answer was correct or not 
+and training type.
+
+Note that word group and asterisk show current values (they could be different at the moment of training).
+
+By double click on a line one could open 
+[clause editing window](https://github.com/Alex-D-Green/DDictionary/wiki/AddingNewWords#adding-new-words) for selected word.
+
+Word that were deleted are not shown in the list.
