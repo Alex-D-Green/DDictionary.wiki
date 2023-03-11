@@ -27,12 +27,12 @@ counted as error.
 User can use button with question mark nearby the errors counter to get a hint (program will show the next
 correct letter). But each pressing on it increase errors counter as well.
 
-If user doesn't know the right answer he/she could press "I don't know" button. But regardless current
+If user doesn't know the right answer they could press "I don't know" button. But regardless current
 value of the errors counter user can keep on trying to write the word till the end.
 
 After user finished the word or pressed "I don't know" button program would show the right answer.
 
-[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordTranslationRoundResult.png|alt=round_result]]
+[[https://github.com/Alex-D-Green/DDictionary/wiki/images/WordsConstructorRoundResult.png|alt=round_result]]
 
 If the errors counter is greater or equal than zero and user didn't press "I don't know" button the answer 
 will be counted as correct.
